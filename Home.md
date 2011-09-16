@@ -3,7 +3,7 @@ MPlayerControl is a library and example programming for accessing mplayer and me
 LibMPlayerCommon is the code that wraps mplayer and mencoder.  
 MPlayerExample is an example .NET winform user interface.
 
-Both have been tested on Windows (XP/7) and Linux (Ubuntu 10.04/10.10 and OpenSuse 10.3).  Presumably both the library and user interface should work on OS X.
+Both have been tested on Windows (XP/7) and Linux (Ubuntu 10.04/10.10/11.04 and OpenSuse 10.3).  Presumably both the library and user interface should work on OS X.
 
 Some included functions that are included make it simple to convert x264, mpeg, avi, and even create a slideshow with music.
 
