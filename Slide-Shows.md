@@ -4,7 +4,7 @@ If you do not want any audio then leave the audio parameter as an empty string.
 
 For example you can create a slide show with the code shown below.  This slide show will include four images, include a mp3 as background music, have a 15 second interval between images and will save a video called helloworld.mpg.
 
-`
+```C#
  LibMPlayerCommon.SlideShow a = new LibMPlayerCommon.SlideShow();
  List<LibMPlayerCommon.SlideShowInfo> b = new  List<LibMPlayerCommon.SlideShowInfo>();
  
@@ -14,4 +14,4 @@ For example you can create a slide show with the code shown below.  This slide s
  b.Add(new LibMPlayerCommon.SlideShowInfo(@"C:\Documents and Settings\All Users\Documents\My Pictures\Sample Pictures\Winter.jpg",  LibMPlayerCommon.SlideShowEffect.Normal)); 
  
  a.CreateSlideShow(b, @"C:\Documents and Settings\Peter\Desktop\hellworld.mpg", @"C:\Documents and Settings\All Users\Documents\My Music\Magnatune Compilation\Rock\16. TranceVision_ Alpha.mp3", 15);
-`
+```
