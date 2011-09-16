@@ -1,6 +1,6 @@
 To convert a video to a dvd ready mpeg video file you can use code similar to the code shown below.
 
-`
+```C#
  public void Convert()
  {
      LibMPlayerCommon.Mencoder a = new LibMPlayerCommon.Mencoder(); 
@@ -13,6 +13,6 @@ To convert a video to a dvd ready mpeg video file you can use code similar to th
  { 
     MessageBox.Show("Video Converted");
  }
-`
+```
 
 
