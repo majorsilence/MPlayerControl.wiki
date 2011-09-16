@@ -13,5 +13,5 @@ For example you can create a slide show with the code shown below.  This slide s
  b.Add(new LibMPlayerCommon.SlideShowInfo(@"C:\Documents and Settings\All Users\Documents\My Pictures\Sample Pictures\Water lilies.jpg",  LibMPlayerCommon.SlideShowEffect.Normal)); 
  b.Add(new LibMPlayerCommon.SlideShowInfo(@"C:\Documents and Settings\All Users\Documents\My Pictures\Sample Pictures\Winter.jpg",  LibMPlayerCommon.SlideShowEffect.Normal)); 
  
- a.CreateSlideShow(b, @"C:\Documents and Settings\Peter\Desktop\hellworld.avi", @"C:\Documents and Settings\All Users\Documents\My Music\Magnatune Compilation\Rock\16. TranceVision_ Alpha.mp3", 15);
+ a.CreateSlideShow(b, @"C:\Documents and Settings\Peter\Desktop\helloworld.avi", @"C:\Documents and Settings\All Users\Documents\My Music\Magnatune Compilation\Rock\16. TranceVision_ Alpha.mp3", 15);
 ```
