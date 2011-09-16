@@ -4,7 +4,8 @@ To convert a video to a dvd ready mpeg video file you can use code similar to th
  public void Convert()
  {
      LibMPlayerCommon.Mencoder a = new LibMPlayerCommon.Mencoder(); 
-     a.Convert2DvdMpeg(LibMPlayerCommon.Mencoder.RegionType.NTSC, "\\The\Path\To\The\Video\To\Convert", "\\The\New\Video\Path.mpg");
+     a.Convert2DvdMpeg(LibMPlayerCommon.Mencoder.RegionType.NTSC, 
+         @"\\The\Path\To\The\Video\To\Convert", @"\\The\New\Video\Path.mpg");
   
      a.ConversionComplete+=new LibMPlayerCommon.MplayerEventHandler(a_ConversionComplete);
  }
