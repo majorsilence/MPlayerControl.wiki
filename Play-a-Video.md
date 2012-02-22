@@ -26,6 +26,8 @@ class MainClass
 
 ```
 
+On windows you will generally want to use the Direct3D back end.  If you do not mplayer will open in its own window instead of the handle you pass in.  
+
 # Windows Form Example
 ```C#
 using System;
