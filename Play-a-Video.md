@@ -2,6 +2,7 @@ This is the easiest way to use mplayer.  You load a video and play it.  This pro
 
 If you were running this in a winforms application you could pass in any controls Handle.ToInt32() when initializing the Player class and the video would play inside of your application.
 
+# Console Example
 ```C#
 using System;
 using LibMPlayerCommon;
@@ -22,5 +23,44 @@ class MainClass
 		System.Console.ReadLine();
 	}
 }
+
+```
+
+# Windows Form Example
+```C#
+using System;
+using System.Windows.Forms;
+using LibMPlayerCommon;
+
+
+    static class Program
+    {
+        [STAThread]
+        static void Main()
+        {
+            PlayVideo frm = new PlayVideo();
+            frm.Height = 600;
+            frm.Width = 800;
+           
+            Application.Run(frm);
+        }
+    }
+
+    public class PlayVideo : System.Windows.Forms.Form
+    {
+        public PlayVideo()
+        {
+            this.Load += new EventHandler(frm_Load);
+        }
+        
+        private void frm_Load(object sender, EventArgs e)
+        {
+            int handle = (int)this.Handle; 
+           
+            MPlayer _play;
+            _play = new MPlayer(handle, MplayerBackends.Direct3D, @"\\path\to\mplayer.exe");
+            _play.Play(@"/path/to/some/video.avi");
+        }
+    }
 
 ```
