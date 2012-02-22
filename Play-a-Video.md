@@ -14,7 +14,7 @@ class MainClass
 		
 		MPlayer _play;
 		_play = new MPlayer(handle, MplayerBackends.SDL,
-			"\\path\to\mplayer.exe");
+			@"\\path\to\mplayer.exe");
 		
 		_play.Play(@"/path/to/some/video.avi");
 			
