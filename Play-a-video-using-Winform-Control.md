@@ -1,4 +1,7 @@
 
+Add a reference to LibMPlayerCommon, LibImages, and LibMPlayerWinform.
+
+Create a new file and class called test2 and paste in this code.   You now have a working video/audio player.
 
 ```c-sharp
 using System;
@@ -30,3 +33,5 @@ namespace Test
 
 }
 ```
+
+As we can see in the example above the most simple way to add video is to create an instance of the LibMPlayerWinform.WinFormMPlayerControl user control and add it to a form.  Then set the path to mplayer.exe and your video and you are good to go.
