@@ -10,13 +10,15 @@ Create a new window called Main Window.  Make sure to then include ``` xmlns:mpl
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         Title="MainWindow" Height="350" Width="525"
-        xmlns:wf="clr-namespace:System.Windows.Forms;assembly=System.Windows.Forms" Loaded="Window_Loaded"
+        Loaded="Window_Loaded"
          xmlns:mplayerControl="clr-namespace:WpfMPlayer">
     <Grid>
         <mplayerControl:WpfMPlayerControl x:Name="videoControl" Margin="12" />
     </Grid>
 </Window>
 ```
+
+Then in MainWindow.xaml.cs set the path to mplayer.exe and to the video file that is to be played.
 
 ```c-sharp
 using System;
