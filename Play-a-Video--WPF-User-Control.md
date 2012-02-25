@@ -1,4 +1,9 @@
+# Play a video using WPF Control
 Add a reference to LibMPlayerCommon, LibImages, and WpfMPlayer.
+
+
+Create a new window called Main Window.  Make sure to then include ``` xmlns:mplayerControl="clr-namespace:WpfMPlayer" ```
+
 
 ```XAML
 <Window x:Class="WpfMPlayer.MainWindow"
