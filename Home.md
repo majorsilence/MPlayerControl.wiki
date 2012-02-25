@@ -11,10 +11,4 @@ The two main classes are MPlayer and MEncoder.  There are also other supporting 
 
 The Discover class makes it very simple to retrieve information on video or audio file or even discover if it is a video or audio file.
 
-[Create X264 Video](https://github.com/majorsilence/MPlayerControl/wiki/Create-X264-Video)
-
-[DVD ready mpeg](https://github.com/majorsilence/MPlayerControl/wiki/DVD-ready-mpeg)
-
-[Play a Video](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video)
-
-[Slide Shows](https://github.com/majorsilence/MPlayerControl/wiki/Slide-Shows)
+See the [Content Page](https://github.com/majorsilence/MPlayerControl/wiki/_pages).
