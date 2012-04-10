@@ -14,7 +14,7 @@ This example requires mencoder.exe to be in the same working directory as your p
  
  private void a_ConversionComplete(object sender, LibMPlayerCommon.MplayerEvent e)
  { 
-    MessageBox.Show("Video Converted");
+    System.Console.WriteLine("Video Converted");
  }
 ```
 
