@@ -1,1 +1,1 @@
-Commercial support is available from http://mplayercontrol.majorsilence.com.
+Commercial support is available from [http://mplayercontrol.majorsilence.com](http://mplayercontrol.majorsilence.com).
