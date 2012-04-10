@@ -66,3 +66,4 @@ using LibMPlayerCommon;
     }
 
 ```
+Remember that the handle in this example is the handle from the control that the video will be played in.  If you are unsure of what control to use place a panel on your form and use the panel handle.
