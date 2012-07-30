@@ -5,7 +5,7 @@ Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe)
 List<int> tracks = file.AudioList;
 ```
 
-This will give you a list of audio track ids that can be used with the MPlayer class function SwitchAudioTrack.
+This will give you a list of audio track ids that can be used with the MPlayer class function SwitchAudioTrack.  The example below will get a list of audio tracks in a file.  Start playing the file and if the number of audio tracks is greater than 1 it will switch to the second track.
 
 ```c#
 using System;
