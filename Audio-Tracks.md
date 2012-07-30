@@ -1,9 +1,33 @@
 To get a full list of audio tracks use the Discover class.
 
 ```c#
-Discover file = new Discover("filePathToDiscover.mpg", "mplayerPath.exe");
+Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe);
 List<int> tracks = file.AudioList;
 ```
 
 This will give you a list of audio track ids that can be used with the MPlayer class function SwitchAudioTrack.
 
+```c#
+using System;
+using LibMPlayerCommon;
+
+class MainClass
+{	
+	public static void Main (string[] args)
+	{
+		int handle = (int)System.Diagnostics.Process.GetCurrentProcess().MainWindowHandle;
+		
+                Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe);
+                List<int> tracks = file.AudioList;
+
+		MPlayer _play;
+		_play = new MPlayer(handle, MplayerBackends.SDL,
+			@"\path\to\mplayer.exe");
+		
+		_play.Play(@"/path/to/some/video.avi");
+			
+		Console.WriteLine ("Press enter to exit...");
+		System.Console.ReadLine();
+	}
+}
+```
