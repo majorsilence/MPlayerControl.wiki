@@ -1,7 +1,7 @@
 To get a full list of audio tracks use the Discover class.
 
 ```c#
-Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe);
+Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe");
 List<int> tracks = file.AudioList;
 ```
 
