@@ -17,7 +17,11 @@ If we have the __play__ object above the following events and functions are avai
 * int __GetCurrentPosition()__  - Get the current position in the file being played.
     * It is highly recommended to use the CurrentPosition event instead.
 * void __LoadFile(string filePath)__ - Starts a new video/audio file immediately.  Requires that Play has been called.
-* void MovePosition(int timePosition)__ - Move to a new position in the video in seconds.
+* void __MovePosition(int timePosition)__ - Move to a new position in the video in seconds.
+* void __Mute()__ - Toggle Mute.  
+* void __Pause()__ - Pause the current video.  If paused it will unpause.
+* void __Play(string filePath)__ - Load and start playing a video.
+* void __Quit()__ - Close MPlayer instance.
 
 # Properties
 * int __CurrentStatus__ - The current status of the player. Paused, Playing, Stopped.
