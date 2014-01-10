@@ -16,7 +16,10 @@ If we have the __play__ object above the following events and functions are avai
 * int __CurrentPlayingFileLength()__ - Retrieves the number of seconds of the current playing video.
 * int __GetCurrentPosition()__  - Get the current position in the file being played.
     * It is highly recommended to use the CurrentPosition event instead.
+* void __LoadFile(string filePath)__ - Starts a new video/audio file immediately.  Requires that Play has been called.
+* void MovePosition(int timePosition)__ - Move to a new position in the video in seconds.
 
 # Properties
 * int __CurrentStatus__ - The current status of the player. Paused, Playing, Stopped.
 * bool __FullScreen__ - Get if the video is full is screen or not.  Set video to play in fullscreen.
+* bool __MplayerRunning__ - Is mplayer already running?  True or False.
