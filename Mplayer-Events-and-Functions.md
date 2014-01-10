@@ -1,11 +1,11 @@
-The MPlayer object has several events and functions that.
+The MPlayer object has several events, functions, and properties.
 
 ```c#
 int handle = (int)this.Handle; 
            
 MPlayer play = new MPlayer(handle, MplayerBackends.Direct3D, @"\\path\to\mplayer.exe");
 ```
-If we have the __play__ object above the following events and functions are avaialble.
+If we have the __play__ object above the following events and functions are available.
 
 
 # Events
@@ -22,6 +22,10 @@ If we have the __play__ object above the following events and functions are avai
 * void __Pause()__ - Pause the current video.  If paused it will unpause.
 * void __Play(string filePath)__ - Load and start playing a video.
 * void __Quit()__ - Close MPlayer instance.
+* void __Seek(int value, Seek type)__ - Seek a new position.  Seek to some place in the movie.
+    * Seek.Relative is a relative seek of +/- value seconds (default).
+    * Seek.Percentage is a seek to value % in the movie.
+    * Seek.Percentage is a seek to value % in the movie.
 
 # Properties
 * int __CurrentStatus__ - The current status of the player. Paused, Playing, Stopped.
