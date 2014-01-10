@@ -14,8 +14,11 @@ If we have the __play__ object above the following events and functions are avai
 
 # Functions
 * __MPlayer(int wid, MplayerBackends backend)__ - Initialize MPlayer object
+    * wid - handle of gui object that video will play on
 * __MPlayer(int wid, MplayerBackends backend, string mplayerPath)__ - Initialize MPlayer object
+    * wid - handle of gui object that video will play on
 * __MPlayer(int wid, MplayerBackends backend, string mplayerPath, bool loadMplayer)__ - Initialize MPlayer object
+    * loadMplayer - Load mplayer.exe immediately in the background.
 * int __CurrentPlayingFileLength()__ - Retrieves the number of seconds of the current playing video.
 * int __GetCurrentPosition()__  - Get the current position in the file being played.
     * It is highly recommended to use the CurrentPosition event instead.
