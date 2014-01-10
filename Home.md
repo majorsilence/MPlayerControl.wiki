@@ -20,4 +20,5 @@ The Discover class makes it very simple to retrieve information on video or audi
 * [Create X264 Videos](https://github.com/majorsilence/MPlayerControl/wiki/Create-X264-Video)
 * [Create Slide Shows](https://github.com/majorsilence/MPlayerControl/wiki/Slide-Shows)
 * [Create DVD ready mpeg](https://github.com/majorsilence/MPlayerControl/wiki/DVD-ready-mpeg)
+* [MPlayer Events and Functions](https://github.com/majorsilence/MPlayerControl/wiki/Mplayer-Events-and-Functions)
 
