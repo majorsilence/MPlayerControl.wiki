@@ -13,6 +13,9 @@ If we have the __play__ object above the following events and functions are avai
 * __VideoExited__ - Event is raised when the end of file is reached.  Also works with audio files.
 
 # Functions
+* __MPlayer(int wid, MplayerBackends backend)__ - Initialize MPlayer object
+* __MPlayer(int wid, MplayerBackends backend, string mplayerPath)__ - Initialize MPlayer object
+* __MPlayer(int wid, MplayerBackends backend, string mplayerPath, bool loadMplayer)__ - Initialize MPlayer object
 * int __CurrentPlayingFileLength()__ - Retrieves the number of seconds of the current playing video.
 * int __GetCurrentPosition()__  - Get the current position in the file being played.
     * It is highly recommended to use the CurrentPosition event instead.
