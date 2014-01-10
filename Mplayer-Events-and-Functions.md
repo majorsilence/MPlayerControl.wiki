@@ -26,6 +26,14 @@ If we have the __play__ object above the following events and functions are avai
     * Seek.Relative is a relative seek of +/- value seconds (default).
     * Seek.Percentage is a seek to value % in the movie.
     * Seek.Percentage is a seek to value % in the movie.
+* void __SetSize(int width, int height)__ - Change the width and height of the playing video.
+* void __Stop()__ - Stop the current video.
+* void __SwitchAudioTrack(int track)__ - Switch the audio track that is playing in the video.
+    * Use the Discover class to find this information
+* void __SwitchSubtitle(int sub)__ - Switch the subtitles that are displayed in the video.
+    * Use the Discover class to find this information
+* void __ToggleFullScreen()__ - Toggle Fullscreen.
+* void __Volume(int volumn)__ - Changes volume. Accepts a volume value of 0 - 100.
 
 # Properties
 * int __CurrentStatus__ - The current status of the player. Paused, Playing, Stopped.
