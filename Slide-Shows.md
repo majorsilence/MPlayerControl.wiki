@@ -6,7 +6,7 @@ For example you can create a slide show with the code shown below.  This slide s
 
 This example requires mencoder.exe to be in the same working directory as your program.
 
-```C#
+```c#
  LibMPlayerCommon.SlideShow a = new LibMPlayerCommon.SlideShow();
  List<LibMPlayerCommon.SlideShowInfo> b = new  List<LibMPlayerCommon.SlideShowInfo>();
  
