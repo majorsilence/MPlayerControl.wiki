@@ -1,9 +1,8 @@
-
 Add a reference to LibMPlayerCommon, LibImages, and LibMPlayerWinform.
 
 Create a new file and class called test2 and paste in this code.   You now have a working video/audio player.
 
-```c-sharp
+```c#
 using System;
 using System.Windows.Forms;
 using LibMPlayerCommon;
