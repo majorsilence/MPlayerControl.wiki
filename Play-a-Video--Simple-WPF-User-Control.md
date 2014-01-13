@@ -5,7 +5,7 @@ Add a reference to LibMPlayerCommon, LibImages, and WpfMPlayer.
 Create a new window called Main Window.  Make sure to then include ``` xmlns:mplayerControl="clr-namespace:WpfMPlayer" ```
 
 
-```XAML
+```xaml
 <Window x:Class="WpfMPlayer.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
@@ -20,7 +20,7 @@ Create a new window called Main Window.  Make sure to then include ``` xmlns:mpl
 
 Then in MainWindow.xaml.cs set the path to mplayer.exe and to the video file that is to be played.
 
-```c-sharp
+```c#
 using System;
 using System.Collections.Generic;
 using System.Linq;
