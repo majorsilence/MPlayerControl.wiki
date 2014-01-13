@@ -2,7 +2,7 @@ To convert a video to a dvd ready mpeg video file you can use code similar to th
 
 This example requires mencoder.exe to be in the same working directory as your program.
 
-```C#
+```c#
  public void Convert()
  {
      LibMPlayerCommon.Mencoder a = new LibMPlayerCommon.Mencoder(); 
