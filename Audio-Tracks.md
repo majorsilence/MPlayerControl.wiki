@@ -17,8 +17,8 @@ class MainClass
 	{
 		int handle = (int)System.Diagnostics.Process.GetCurrentProcess().MainWindowHandle;
 		
-                Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe);
-                List<int> tracks = file.AudioList;
+		Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe);
+		List<int> tracks = file.AudioList;
 
 		MPlayer _play;
 		_play = new MPlayer(handle, MplayerBackends.SDL,
