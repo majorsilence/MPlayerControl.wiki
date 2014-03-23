@@ -26,9 +26,9 @@ class MainClass
 		
 		_play.Play(@"/path/to/some/video.avi");
 		if (tracks.Count > 1)
-                {
+		{
                     _play.SwitchAudioTrack(tracks[1]);
-                ]
+		}
 
 		Console.WriteLine ("Press enter to exit...");
 		System.Console.ReadLine();
