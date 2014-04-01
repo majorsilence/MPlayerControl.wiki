@@ -20,6 +20,7 @@ Create a new window called Main Window.  Make sure to then include ``` xmlns:mpl
 
 Then in MainWindow.xaml.cs set the path to mplayer.exe and to the video file that is to be played.
 
+## C Sharp
 ```c#
 using System;
 using System.Collections.Generic;
@@ -52,4 +53,34 @@ namespace WpfMPlayer
     }
 }
 
+```
+
+## VB
+```vb
+Imports System.Collections.Generic
+Imports System.Linq
+Imports System.Text
+Imports System.Windows
+Imports System.Windows.Controls
+Imports System.Windows.Data
+Imports System.Windows.Documents
+Imports System.Windows.Input
+Imports System.Windows.Media
+Imports System.Windows.Media.Imaging
+Imports System.Windows.Navigation
+Imports System.Windows.Shapes
+Imports LibMPlayerCommon
+
+Namespace WpfMPlayer
+	Public Partial Class MainWindow
+		Inherits Window
+		Public Sub New()
+			InitializeComponent()
+		End Sub
+		Private Sub Window_Loaded(sender As Object, e As RoutedEventArgs)
+			videoControl.MPlayerPath = "\\Path\to\mplayer.exe"
+			videoControl.VideoPath = "\\Path\to\video\file"
+		End Sub
+	End Class
+End Namespace
 ```
