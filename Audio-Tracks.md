@@ -2,6 +2,7 @@ To get a full list of audio tracks use the Discover class.
 
 ```c#
 Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe");
+file.Execute();
 List<int> tracks = file.AudioList;
 ```
 
@@ -19,6 +20,7 @@ class MainClass
 		int handle = (int)System.Diagnostics.Process.GetCurrentProcess().MainWindowHandle;
 		
 		Discover file = new Discover(@"/path/to/some/video.avi", @"\path\to\mplayer.exe");
+                file.Execute();
 		List<int> tracks = file.AudioList;
 
 		MPlayer _play;
@@ -46,6 +48,7 @@ Class MainClass
 		Dim handle As Integer = CInt(System.Diagnostics.Process.GetCurrentProcess().MainWindowHandle)
 
 		Dim file As New Discover("/path/to/some/video.avi", "\path\to\mplayer.exe")
+                file.Execute()
 		Dim tracks As List(Of Integer) = file.AudioList
 
 		Dim _play As MPlayer
