@@ -16,6 +16,7 @@ The Discover class makes it very simple to retrieve information on video or audi
 * [Play a Video](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video)
 * [WPF User Control](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video--Simple-WPF-User-Control)
 * [Winform User Control](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-video-using-Winform-Control)
+* [GTK Widget Control](https://github.com/majorsilence/MPlayerControl/wiki/Gtk-User-Control)
 * [Discover File Details/Audio Tracks](https://github.com/majorsilence/MPlayerControl/wiki/Audio-Tracks)
 * [Create X264 Videos](https://github.com/majorsilence/MPlayerControl/wiki/Create-X264-Video)
 * [Create Slide Shows](https://github.com/majorsilence/MPlayerControl/wiki/Slide-Shows)
