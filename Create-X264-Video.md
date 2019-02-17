@@ -23,7 +23,7 @@ Public Shared Sub Main(args As String())
 	Dim a As New LibMPlayerCommon.Mencoder()
 	a.Convert2X264("\\The\Path\To\The\Video\To\Convert", "\\The\New\Video\Path.mp4")
 
- AddHandler a.ConversionComplete, New LibMPlayerCommon.MplayerEventHandler(AddressOf a_ConversionComplete) 
+     AddHandler a.ConversionComplete, New LibMPlayerCommon.MplayerEventHandler(AddressOf a_ConversionComplete) 
 
 
 End Sub
