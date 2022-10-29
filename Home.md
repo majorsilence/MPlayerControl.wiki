@@ -15,6 +15,11 @@ The Discover class makes it very simple to retrieve information on video or audi
 # Version 1 - net6.0 - Basics
 TODO
 
+Mainly namespace changes and removal of old code.  For example
+
+* __using LibMPlayerCommon;__ changes to __using Majorsilence.Media.Videos;__.
+
+
 # Version 1 - net48 - Basics
 * [Play a Video](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video)
 * [WPF User Control](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video--Simple-WPF-User-Control)
