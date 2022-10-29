@@ -1,6 +1,6 @@
-MPlayerControl is a library written in c# and usable from any .NET language (c#, IronPython, VB.NET, IronRuby, etc..) and example program for accessing mplayer and mencoder.  With it you can watch videos, listen to audio, or convert videos.  You can also do anything that is possible with mencoder.
+MPlayerControl is a library written in c# and usable from any .NET language (c#, IronPython, VB.NET, IronRuby, etc..) and example program for accessing mplayer, libmpv, and mencoder.  With it you can watch videos, listen to audio, or convert videos.  You can also do anything that is possible with mencoder.
 
-LibMPlayerCommon is the code that wraps mplayer and mencoder.  
+LibMPlayerCommon (v1)/Majorsilence.Media.Videos (v2) is the code that wraps mplayer, libmpv, and mencoder.  
 MPlayerExample is an example .NET winform user interface.
 WpfMPlayer is a wpf user control and wpf example program (Windows only).
 
