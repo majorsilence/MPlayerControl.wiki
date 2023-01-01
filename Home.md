@@ -1,4 +1,4 @@
-MPlayerControl is a library written in c# and usable from any .NET language (c#, IronPython, VB.NET, IronRuby, etc..) and example program for accessing mplayer, libmpv, and mencoder.  With it you can watch videos, listen to audio, or convert videos.  You can also do anything that is possible with mencoder.
+MPlayerControl is a library written in c# and usable from any .NET language (c#, IronPython, VB.NET, IronRuby, etc..) and example program for accessing mplayer, libmpv, mencoder, ffmpeg, and ffprobe.  With it you can watch videos, listen to audio, or convert videos.  You can also do anything that is possible with mencoder.
 
 This is a personal project that as of 2022 is just for me to play around with things.  If you are a dotnet developer looking for a way to interact with video and audio I suggest one of these projects instead.
 
