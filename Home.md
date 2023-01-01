@@ -18,7 +18,7 @@ The two main classes are MPlayer and MEncoder.  There are also other supporting 
 
 The Discover class makes it very simple to retrieve information on video or audio file or even discover if it is a video or audio file.
 
-# Version 1 - net6.0 - Basics
+# Version 1.8+ - net6.0 - Basics
 TODO
 
 Mainly namespace changes and removal of old code.  For example
@@ -26,7 +26,7 @@ Mainly namespace changes and removal of old code.  For example
 * __using LibMPlayerCommon;__ changes to __using Majorsilence.Media.Videos;__.
 
 
-# Version 1 - net48 - Basics
+# Version 1.6 or less - net48 - Basics
 * [Play a Video](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video)
 * [WPF User Control](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-Video--Simple-WPF-User-Control)
 * [Winform User Control](https://github.com/majorsilence/MPlayerControl/wiki/Play-a-video-using-Winform-Control)
